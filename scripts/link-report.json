@@ -1,11 +1,11 @@
 {
-  "checked": "2026-11-23",
+  "checked": "2026-11-30",
   "counts": {
-    "error": 33,
-    "blocked": 144,
-    "ok": 559,
-    "dead": 4,
+    "error": 27,
+    "blocked": 143,
+    "ok": 567,
     "moved": 3,
+    "dead": 3,
     "tor": 5
   },
   "results": [
@@ -222,8 +222,8 @@
       "category": "Email Address / Common Email Formats",
       "url": "http://www.onelook.com/reverse-dictionary.shtml",
       "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "https://www.onelook.com/thesaurus"
+      "reason": "HTTP 202",
+      "finalUrl": "https://www.onelook.com/reverse-dictionary.shtml"
     },
     {
       "name": "Reacher Demo",
@@ -405,17 +405,17 @@
       "name": "Who.is",
       "category": "Domain Name / Whois Records",
       "url": "https://who.is/",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 403",
       "finalUrl": "https://who.is/"
     },
     {
       "name": "ViewDNS.info",
       "category": "Domain Name / Whois Records",
       "url": "http://viewdns.info/",
-      "status": "blocked",
-      "reason": "HTTP 403 (bot protection)",
-      "finalUrl": "http://viewdns.info/"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://viewdns.info/"
     },
     {
       "name": "Daily DNS Changes",
@@ -493,8 +493,8 @@
       "name": "crt.sh subdomains",
       "category": "Domain Name / Subdomains",
       "url": "https://crt.sh/?q=%25.{target}",
-      "status": "error",
-      "reason": "HTTP 502",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://crt.sh/?q=%25.example.com"
     },
     {
@@ -646,8 +646,7 @@
       "category": "Domain Name / Certificate Search",
       "url": "https://crt.sh/",
       "status": "error",
-      "reason": "HTTP 502",
-      "finalUrl": "https://crt.sh/"
+      "reason": "AbortError: This operation was aborted"
     },
     {
       "name": "Netlas.io",
@@ -828,9 +827,8 @@
       "name": "dnstwister",
       "category": "Domain Name / Typosquatting",
       "url": "https://dnstwister.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "https://dnstwister.com/"
+      "status": "error",
+      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: dnstwister.com:443, timeout: 10000ms)"
     },
     {
       "name": "BuiltWith",
@@ -876,8 +874,8 @@
       "name": "StatsCrop",
       "category": "Domain Name / Analytics",
       "url": "http://www.statscrop.com/",
-      "status": "blocked",
-      "reason": "HTTP 403 (bot protection)",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://www.statscrop.com/"
     },
     {
@@ -986,9 +984,9 @@
       "name": "CheckShortURL",
       "category": "Domain Name / URL Expanders",
       "url": "http://checkshorturl.com/",
-      "status": "blocked",
-      "reason": "HTTP 503",
-      "finalUrl": "http://checkshorturl.com/"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://checkshorturl.com/"
     },
     {
       "name": "URL Unshortener",
@@ -1010,8 +1008,9 @@
       "name": "KnowURL",
       "category": "Domain Name / URL Expanders",
       "url": "http://www.knowurl.com/",
-      "status": "error",
-      "reason": "EAI_AGAIN: getaddrinfo EAI_AGAIN www.knowurl.com"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "http://www.knowurl.com/"
     },
     {
       "name": "VisualPing",
@@ -1161,8 +1160,8 @@
       "name": "IP Location Finder",
       "category": "IP & MAC Address / Geolocation",
       "url": "https://www.iplocation.net/",
-      "status": "blocked",
-      "reason": "HTTP 403 (bot protection)",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://www.iplocation.net/"
     },
     {
@@ -1265,9 +1264,8 @@
       "name": "Team Cymru IP to ASN",
       "category": "IP & MAC Address / IPv4",
       "url": "https://asn.cymru.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "https://asn.cymru.com/"
+      "status": "error",
+      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: asn.cymru.com:443, timeout: 10000ms)"
     },
     {
       "name": "IP to ASN DB",
@@ -1538,7 +1536,7 @@
       "url": "https://www.yandex.com/images/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://www.yandex.com/showcaptcha?cc=1&form-fb-hint=2.4.a4502975a88c9f60d6f779f696bd36ff3de3649a71a858da91ff3ed2e8ce9f6a174638df6e13c3aae09a10983243a1069b7b318f39d2e12ff80390&mt=26B1AD68F363ED6082E031766CB9FD29CA77A7A75C3083A9031EAE826DE58922E98289F1635177034FEF196B0482BB6027419D5C34AF71962B8FF0C792CD4F9F7D20AD28088AF58DE8327698AACEF1A07917411D077507C74534ED993BD1250BE5BD30B5904074D34A65A0584C34EAA3B40F5E41887FB4A2FF481B6CE3D7FA7C87D6B4A380AC9D359EDA6C4817A0DBE0E515EB7D6F117F&retpath=aHR0cHM6Ly93d3cueWFuZGV4LmNvbS9pbWFnZXM%2C_0dc71597feed10aee126050b7d820e1a&t=2%252F1795444620%252Fd052308887fc522ebbcdffa011ea27c9&u=9809784411321996400&s=b6d5479be093a56c183c8b6e94e9be6a"
+      "finalUrl": "https://www.yandex.com/showcaptcha?cc=1&form-fb-hint=2.4.d775853829fe287564018e5cab5e2a9246447c838f0c377c013c15aab634c7e09e04f7629558edda666b2f6b64ba860992984820884f0cacdedc5f&mt=EAEC73CAAC7F39236679E1F3E4C76AADBD73EAA11A402FE280ADC8102E4E14DC8077F500CA5DD2203098EE7CE2EE9E2CC64397423D5FA6AF8B3D018997F83BF1958579476D6AD528D65E2C5711D0E61237231FC4343246A2744BB99C39865C2F710927A190BF2478E499B82F2CEFC4EBB81A73EB101B993400176F35346907B85444BDA5A365602982D07DD994BFF3D15FAE8FA6CE2C732D1D05&retpath=aHR0cHM6Ly93d3cueWFuZGV4LmNvbS9pbWFnZXM%2C_a32421b7fa7cfaed25f62c7c82db9ef9&t=2%252F1796052338%252F2d95bc676632749c1bd7d38972316fb4&u=9850567681711282489&s=7cb8d829dba8a16786d268dbf9d3364d"
     },
     {
       "name": "Baidu Images",
@@ -1615,8 +1613,8 @@
       "name": "ImageNet",
       "category": "Images / Videos / Docs / Images / Search",
       "url": "http://image-net.org/",
-      "status": "dead",
-      "reason": "connection refused"
+      "status": "error",
+      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: image-net.org:80, timeout: 10000ms)"
     },
     {
       "name": "Places2",
@@ -1711,7 +1709,7 @@
       "category": "Images / Videos / Docs / Images / Flickr",
       "url": "http://flickrhivemind.net/",
       "status": "error",
-      "reason": "UND_ERR_SOCKET: other side closed"
+      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: flickrhivemind.net:80, timeout: 10000ms)"
     },
     {
       "name": "ExifEditor",
@@ -1765,8 +1763,8 @@
       "name": "FotoForensics",
       "category": "Images / Videos / Docs / Images / Forensics",
       "url": "http://fotoforensics.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 403 (bot protection)",
       "finalUrl": "https://fotoforensics.com/"
     },
     {
@@ -1789,8 +1787,9 @@
       "name": "ExifTool",
       "category": "Images / Videos / Docs / Images / Forensics",
       "url": "https://exiftool.org/",
-      "status": "error",
-      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: exiftool.org:443, timeout: 10000ms)"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://exiftool.org/"
     },
     {
       "name": "i2OCR",
@@ -2332,9 +2331,9 @@
       "name": "Radaris",
       "category": "People Search Engines / General People Search",
       "url": "http://radaris.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "http://radaris.com/"
+      "status": "blocked",
+      "reason": "HTTP 403 (bot protection)",
+      "finalUrl": "https://radaris.com/"
     },
     {
       "name": "Intelius",
@@ -2438,7 +2437,7 @@
       "url": "http://sortedbyname.com/",
       "status": "blocked",
       "reason": "HTTP 403 (bot protection)",
-      "finalUrl": "http://sortedbyname.com/"
+      "finalUrl": "https://sortedbyname.com/"
     },
     {
       "name": "True People Search",
@@ -2764,8 +2763,8 @@
       "name": "Redfin",
       "category": "Public Records / Property Records",
       "url": "https://www.redfin.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 405 (bot protection)",
       "finalUrl": "https://www.redfin.com/"
     },
     {
@@ -2805,8 +2804,8 @@
       "category": "Public Records / Court / Criminal Records",
       "url": "http://www.familywatchdog.us/",
       "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "https://www.familywatchdog.us/"
+      "reason": "HTTP 202",
+      "finalUrl": "http://www.familywatchdog.us/"
     },
     {
       "name": "Felon Spy",
@@ -2844,9 +2843,8 @@
       "name": "Mugshots.com",
       "category": "Public Records / Court / Criminal Records",
       "url": "http://mugshots.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "https://mugshots.com/"
+      "status": "dead",
+      "reason": "DNS: domain does not resolve"
     },
     {
       "name": "judyrecords",
@@ -2884,8 +2882,8 @@
       "name": "Google Scholar Case Law",
       "category": "Public Records / Court / Criminal Records",
       "url": "https://scholar.google.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 403",
       "finalUrl": "https://scholar.google.com/"
     },
     {
@@ -2908,8 +2906,8 @@
       "name": "UniCourt",
       "category": "Public Records / Court / Criminal Records",
       "url": "https://unicourt.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 405 (bot protection)",
       "finalUrl": "https://unicourt.com/"
     },
     {
@@ -3066,8 +3064,9 @@
       "name": "GOVDATA - Das Datenportal für Deutschland (German)",
       "category": "Public Records",
       "url": "https://www.govdata.de/",
-      "status": "error",
-      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.govdata.de:443, timeout: 10000ms)"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://www.govdata.de/"
     },
     {
       "name": "Open-Data-Portal München (German)",
@@ -3169,8 +3168,8 @@
       "name": "Ripoff Report",
       "category": "Business Records / General Info & News",
       "url": "http://www.ripoffreport.com/",
-      "status": "blocked",
-      "reason": "HTTP 403 (bot protection)",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://www.ripoffreport.com/"
     },
     {
@@ -3225,9 +3224,9 @@
       "name": "Buzzfile",
       "category": "Business Records / Company Profiles",
       "url": "http://www.buzzfile.com/Home/Basic",
-      "status": "blocked",
-      "reason": "HTTP 403 (bot protection)",
-      "finalUrl": "http://www.buzzfile.com/Home/Basic"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://www.buzzfile.com/Home/Basic"
     },
     {
       "name": "LittleSis",
@@ -3329,8 +3328,8 @@
       "name": "Crunchbase",
       "category": "Business Records / Company Profiles",
       "url": "https://www.crunchbase.com/#/home/index",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 403 (bot protection)",
       "finalUrl": "https://www.crunchbase.com/"
     },
     {
@@ -3361,8 +3360,8 @@
       "name": "RBA - Business Information Resources",
       "category": "Business Records / Additional Resources",
       "url": "http://www.rba.co.uk/sources/",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 403 (bot protection)",
       "finalUrl": "http://www.rba.co.uk/sources/"
     },
     {
@@ -3457,8 +3456,8 @@
       "name": "FlightAware - Live Flight Tracker",
       "category": "Transportation / Air Traffic Records",
       "url": "http://flightaware.com/live/",
-      "status": "error",
-      "reason": "HTTP 402",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://www.flightaware.com/live/"
     },
     {
@@ -3779,7 +3778,7 @@
       "url": "https://yandex.com/maps/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://yandex.com/showcaptcha?cc=1&form-fb-hint=2.25.f0ef0d6f0b5c29167635f2330b643bcd042065eca52ba19ae95b9f1d61e4736f03351d34a60fa936e8c5f5d5b9765f29e39fd921bf93d338a23f98&mt=44E74A630D4CE3451A4A139AF2F90B2609C7360551E957C73CE1EC944CE9814ABF87F82CC75EA1AA0E8603E630D71FE719E9B66F0A05CE5ABEC90B90AFEAA0F81FBBF70146C00F0A9805187E1C4ECE44475CD00585C9D884706E09397F81EB75C3511F76E38A5732BE4FD678AF91EAF075A74A70DC7224607C81B02857C3E6E2AED862E1E727316CDDCD25981AF6FCAB946574B90DA84D&retpath=aHR0cHM6Ly95YW5kZXguY29tL21hcHM%2C_d87f7cafc79748ff8d09b398abebfe5c&t=2%252F1795444644%252F402ee119fee9c7a064d16a0fdb943e3c&u=9809786041804531916&s=ff786fceae2e312f6e865213905dc6ee"
+      "finalUrl": "https://yandex.com/showcaptcha?cc=1&form-fb-hint=2.25.c313116c241d0b4f2275a5890dece2a5f805650fd1cdb7d3ef8c9de69bbb62d738c412ee8acf49c51ecc4644ba6ec2e32715d56efc4d8d050fe751&mt=41E4F8A5CB46EA865C6644A9E1B6AC57503DEAA8A9A96209A92AA7F54560D0D0C5B47324EEB71B1B8933B1D9D0E574135D2EC35998660B8612473CCCAED7F22113FF28990E244337474D485F3704D4A0128DB09E96895E1FEEB1EED3099812AAFAB7943E32C33E82EBD5EDA1C6BC0978EF41651DC085FD2A3AF8DAD1E9F53CE782BD2D37EA84DF3894A811C2E61679D80DC3054E7C2AF38B18B9&retpath=aHR0cHM6Ly95YW5kZXguY29tL21hcHM%2C_1a9ede304289989c0bc915ff2687ce5b&t=2%252F1796052372%252Fe7cfede65542e3da2948aed8d218af8a&u=9850569956025045885&s=334de4479eb9d56c033a2dbce0faf79e"
     },
     {
       "name": "Google Earth",
@@ -3833,8 +3832,8 @@
       "name": "EarthExplorer",
       "category": "Geolocation Tools / Maps",
       "url": "https://earthexplorer.usgs.gov/",
-      "status": "blocked",
-      "reason": "HTTP 503",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://earthexplorer.usgs.gov/"
     },
     {
@@ -3962,7 +3961,7 @@
       "url": "http://www.bing.com/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://www.bing.com/?toHttps=1&redig=DEBB9A5820644CB1BD1BB074C0EAAF60"
+      "finalUrl": "https://www.bing.com/?toHttps=1&redig=2F3ECD473B9642BB87D6D139B421E512"
     },
     {
       "name": "DuckDuckGo",
@@ -3986,7 +3985,7 @@
       "url": "https://www.yandex.com/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://yandex.com/"
+      "finalUrl": "https://yandex.com/showcaptcha?cc=1&form-fb-hint=2.46.6b74e0bb6bbdd49d7f3b30e1e0ce0656c7590fa209fb3800832634a2b70049489d7d0c041dd9adde8a7bd0dac1a922337aba7b2db2cc789c0341c3&mt=B972D96A9E55034C1F4B86E9B514166F670BBE2296B7B8E3804EAB99B6D491B55D57D1C62A205F7A7CBC3B10150F4AA045991ABAA5FB5BAEDB0B77E89F46B50450887459C41695DC96E8E25C6FBF37EC27A4BC18328FD862D1B9F12F3F3CDB04EAE09C73DA51325113AA4062D1F7F1D9B596648AE43E9C331FCA7C4FB1E7257D4AD29D321BAEB6DB6AB934CAD5211D3F3BA9DAD0F63D0A39D774&retpath=aHR0cHM6Ly95YW5kZXguY29tLw%2C%2C_c66a7c3f4c0bd20daad0c0b7b821cc18&t=2%252F1796052374%252F30d405080867bd3c964e77eec9bf92b7&u=9850570122522137458&s=79e77e344b1a15eaa4a52d5873beea2f"
     },
     {
       "name": "Baidu",
@@ -4024,8 +4023,9 @@
       "name": "Bing vs. Google",
       "category": "Search Engines / General Search",
       "url": "http://bvsg.org/",
-      "status": "error",
-      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: bvsg.org:80, timeout: 10000ms)"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "http://bvsg.org/"
     },
     {
       "name": "Advangle",
@@ -4063,8 +4063,8 @@
       "name": "Brave",
       "category": "Search Engines / General Search",
       "url": "https://search.brave.com/",
-      "status": "blocked",
-      "reason": "HTTP 429",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://search.brave.com/"
     },
     {
@@ -4209,7 +4209,7 @@
       "url": "http://www.sciencedirect.com/",
       "status": "error",
       "reason": "HTTP 400",
-      "finalUrl": "https://www.sciencedirect.com/user/error/ATN-20?errorContext=hpx-afb6c388-c69e-4501-810b-b265b43452ca"
+      "finalUrl": "https://www.sciencedirect.com/user/error/ATN-20?errorContext=hpx-3967ca79-2719-47ae-aa35-32bd6a1fe3bf"
     },
     {
       "name": "Think Tank Search",
@@ -4257,7 +4257,7 @@
       "url": "http://www.thescipub.com/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://www.thescipub.com/"
+      "finalUrl": "https://thescipub.com/"
     },
     {
       "name": "arXiv.org",
@@ -4558,8 +4558,9 @@
       "name": "archive.today",
       "category": "Archives / Web",
       "url": "https://archive.ph/",
-      "status": "error",
-      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 107.189.8.227:443, timeout: 10000ms)"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://archive.ph/"
     },
     {
       "name": "Cached View",
@@ -4629,8 +4630,9 @@
       "name": "archive.today newest",
       "category": "Archives / Web",
       "url": "https://archive.ph/newest/{target}",
-      "status": "error",
-      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 107.189.8.227:443, timeout: 10000ms)"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://archive.ph/newest/https%3A%2F%2Fexample.com"
     },
     {
       "name": "Wayback Machine (all captures)",
@@ -4676,8 +4678,9 @@
       "name": "UCI Spambase Data Set",
       "category": "Archives / Public Datasets",
       "url": "https://archive.ics.uci.edu/ml/datasets/Spambase",
-      "status": "error",
-      "reason": "AbortError: This operation was aborted"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://archive.ics.uci.edu/dataset/94/spambase"
     },
     {
       "name": "Stanford Large Network Dataset Collection",
@@ -4747,8 +4750,8 @@
       "name": "Word Reference",
       "category": "Language Translation / Text",
       "url": "https://www.wordreference.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "error",
+      "reason": "HTTP 418",
       "finalUrl": "https://www.wordreference.com/"
     },
     {
@@ -4941,8 +4944,9 @@
       "name": "Bitcoin Who's Who",
       "category": "Digital Currency / Bitcoin",
       "url": "http://bitcoinwhoswho.com/",
-      "status": "error",
-      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: bitcoinwhoswho.com:80, timeout: 10000ms)"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://www.bitcoinwhoswho.com/"
     },
     {
       "name": "mempool.space",
@@ -5022,7 +5026,7 @@
       "url": "http://craigslist.org/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://www.craigslist.org/area/kpr"
+      "finalUrl": "https://www.craigslist.org/area/raleigh"
     },
     {
       "name": "Kijiji - Canada Classifieds",
@@ -5046,7 +5050,7 @@
       "url": "http://www.ebay.com/",
       "status": "blocked",
       "reason": "HTTP 403 (bot protection)",
-      "finalUrl": "http://www.ebay.com/"
+      "finalUrl": "https://www.ebay.com/"
     },
     {
       "name": "OfferUp",
@@ -5077,7 +5081,7 @@
       "category": "Classifieds",
       "url": "http://www.totalcraigsearch.com/",
       "status": "dead",
-      "reason": "TLS: C0BC8CDA62740000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
+      "reason": "TLS: self-signed certificate"
     },
     {
       "name": "Search Tempest",
@@ -5436,7 +5440,7 @@
       "url": "https://packetstorm.news/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://packetstorm.news/blocked.html"
+      "finalUrl": "https://packetstorm.news/"
     },
     {
       "name": "NVD - NIST",
@@ -5689,9 +5693,9 @@
       "name": "JonDonym",
       "category": "OpSec / Anonymous Browsing / VPN Tests",
       "url": "http://ip-check.info/?lang=en",
-      "status": "blocked",
-      "reason": "HTTP 429 (bot protection)",
-      "finalUrl": "http://www.google.com/sorry/index?continue=http://www.ip-check.info/%3Flang%3Den&q=EgQDKp1AGL-fkdgGIi0Fm1xjiJcrNsfe8bOHeF_8g6Cy_ipjGqcBeI7DxtJdCXH1gwm26IturBVXkvAyAnJSWgFDYPTSlrSugc24_AE"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://www.ip-check.info/?lang=en"
     },
     {
       "name": "DNS leak test",
@@ -5775,8 +5779,9 @@
       "name": "What browser am I using.co",
       "category": "OpSec / Anonymous Browsing / Browser Tests",
       "url": "http://www.whatbrowseramiusing.co/",
-      "status": "dead",
-      "reason": "connection refused"
+      "status": "error",
+      "reason": "HTTP 502",
+      "finalUrl": "https://www.whatbrowseramiusing.co/"
     },
     {
       "name": "BrowserSpy.dk Browser Information",
@@ -5862,8 +5867,9 @@
       "name": "archive.today",
       "category": "Documentation / Evidence Capture / Web Browsing",
       "url": "https://archive.ph/",
-      "status": "error",
-      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 107.189.8.227:443, timeout: 10000ms)"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://archive.ph/"
     },
     {
       "name": "Web Page Saver",
