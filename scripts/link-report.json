@@ -1,11 +1,11 @@
 {
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "counts": {
-    "error": 27,
-    "blocked": 143,
-    "ok": 567,
+    "error": 24,
+    "blocked": 147,
+    "ok": 564,
+    "dead": 5,
     "moved": 3,
-    "dead": 3,
     "tor": 5
   },
   "results": [
@@ -493,8 +493,8 @@
       "name": "crt.sh subdomains",
       "category": "Domain Name / Subdomains",
       "url": "https://crt.sh/?q=%25.{target}",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "dead",
+      "reason": "HTTP 404",
       "finalUrl": "https://crt.sh/?q=%25.example.com"
     },
     {
@@ -638,7 +638,7 @@
       "category": "Domain Name / Certificate Search",
       "url": "https://search.censys.io/",
       "status": "blocked",
-      "reason": "HTTP 403 (bot protection)",
+      "reason": "HTTP 403",
       "finalUrl": "https://search.censys.io/"
     },
     {
@@ -646,7 +646,8 @@
       "category": "Domain Name / Certificate Search",
       "url": "https://crt.sh/",
       "status": "error",
-      "reason": "AbortError: This operation was aborted"
+      "reason": "HTTP 502",
+      "finalUrl": "https://crt.sh/"
     },
     {
       "name": "Netlas.io",
@@ -827,8 +828,9 @@
       "name": "dnstwister",
       "category": "Domain Name / Typosquatting",
       "url": "https://dnstwister.com/",
-      "status": "error",
-      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: dnstwister.com:443, timeout: 10000ms)"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://dnstwister.com/"
     },
     {
       "name": "BuiltWith",
@@ -914,8 +916,9 @@
       "name": "W3bin.com",
       "category": "Domain Name / Analytics",
       "url": "https://w3bin.com/",
-      "status": "error",
-      "reason": "UND_ERR_SOCKET: other side closed"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://w3bin.com/"
     },
     {
       "name": "Sitedossier",
@@ -1264,8 +1267,9 @@
       "name": "Team Cymru IP to ASN",
       "category": "IP & MAC Address / IPv4",
       "url": "https://asn.cymru.com/",
-      "status": "error",
-      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: asn.cymru.com:443, timeout: 10000ms)"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://asn.cymru.com/"
     },
     {
       "name": "IP to ASN DB",
@@ -1536,7 +1540,7 @@
       "url": "https://www.yandex.com/images/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://www.yandex.com/showcaptcha?cc=1&form-fb-hint=2.4.d775853829fe287564018e5cab5e2a9246447c838f0c377c013c15aab634c7e09e04f7629558edda666b2f6b64ba860992984820884f0cacdedc5f&mt=EAEC73CAAC7F39236679E1F3E4C76AADBD73EAA11A402FE280ADC8102E4E14DC8077F500CA5DD2203098EE7CE2EE9E2CC64397423D5FA6AF8B3D018997F83BF1958579476D6AD528D65E2C5711D0E61237231FC4343246A2744BB99C39865C2F710927A190BF2478E499B82F2CEFC4EBB81A73EB101B993400176F35346907B85444BDA5A365602982D07DD994BFF3D15FAE8FA6CE2C732D1D05&retpath=aHR0cHM6Ly93d3cueWFuZGV4LmNvbS9pbWFnZXM%2C_a32421b7fa7cfaed25f62c7c82db9ef9&t=2%252F1796052338%252F2d95bc676632749c1bd7d38972316fb4&u=9850567681711282489&s=7cb8d829dba8a16786d268dbf9d3364d"
+      "finalUrl": "https://www.yandex.com/showcaptcha?cc=1&form-fb-hint=2.4.2c8d1fdd39ac510b23c8003e940838f16e86176421bd91d6320c6b4857cb9ac3264fb3902fe084e94a809504526efd128a72b54291df042ea4f105&mt=754458B242335CE2F1E878AFC122CD628A951DDA8EA36D508402AEFA6C0F8F217A15BD494D2E5B7834323C150B659DF1032F4EE742E5104239678176CAC95B7EB6435366843DF5D2F17EF82D74634A111AB99C1B6AE3B8603BB6819B8BFA54F97377E01BE530619F023C60EAA7B621E9FC0013A812A033ED76FD1E60E44AAFA9194F644853C2FB304D8233D68A371540AD94E2C2A254CFF0&retpath=aHR0cHM6Ly93d3cueWFuZGV4LmNvbS9pbWFnZXM%2C_d020c215145a51a9782e285c5ccee76d&t=2%252F1796656676%252F586c8fc3e4fc56640a7dc2286553bc1f&u=9891124141046114901&s=a7e1e6ce6cb856d24ea8bbe26f63e585"
     },
     {
       "name": "Baidu Images",
@@ -1644,8 +1648,8 @@
       "name": "Picarta",
       "category": "Images / Videos / Docs / Images / Search",
       "url": "https://picarta.ai/",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 403 (bot protection)",
       "finalUrl": "https://picarta.ai/"
     },
     {
@@ -1731,9 +1735,8 @@
       "name": "Search by Exif",
       "category": "Images / Videos / Docs / Images / Metadata",
       "url": "http://www.exif-search.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "http://www.exif-search.com/"
+      "status": "dead",
+      "reason": "DNS: domain does not resolve"
     },
     {
       "name": "ImgOps",
@@ -1859,9 +1862,9 @@
       "name": "Geo Search Tool",
       "category": "Images / Videos / Docs / Videos / Search",
       "url": "http://www.geosearchtool.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "http://www.geosearchtool.com/"
+      "status": "blocked",
+      "reason": "HTTP 401",
+      "finalUrl": "http://ww547.geosearchtool.com/?tkn=19vnMT3S"
     },
     {
       "name": "Yahoo Video Search",
@@ -2035,9 +2038,9 @@
       "name": "X Advanced Search",
       "category": "Social Networks / Twitter / Search",
       "url": "https://x.com/search-advanced",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch-advanced&mode=login"
+      "status": "blocked",
+      "reason": "HTTP 403 (bot protection)",
+      "finalUrl": "https://x.com/search-advanced"
     },
     {
       "name": "TweeterID",
@@ -3344,8 +3347,8 @@
       "name": "LinkedIn",
       "category": "Business Records / Employee Profiles & Resumes",
       "url": "https://www.linkedin.com/",
-      "status": "blocked",
-      "reason": "HTTP 403 (bot protection)",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://www.linkedin.com/"
     },
     {
@@ -3520,8 +3523,8 @@
       "name": "OpenSeaMap - The free nautical chart",
       "category": "Transportation / Marine Records",
       "url": "http://www.openseamap.org",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 403",
       "finalUrl": "https://openseamap.org/"
     },
     {
@@ -3778,7 +3781,7 @@
       "url": "https://yandex.com/maps/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://yandex.com/showcaptcha?cc=1&form-fb-hint=2.25.c313116c241d0b4f2275a5890dece2a5f805650fd1cdb7d3ef8c9de69bbb62d738c412ee8acf49c51ecc4644ba6ec2e32715d56efc4d8d050fe751&mt=41E4F8A5CB46EA865C6644A9E1B6AC57503DEAA8A9A96209A92AA7F54560D0D0C5B47324EEB71B1B8933B1D9D0E574135D2EC35998660B8612473CCCAED7F22113FF28990E244337474D485F3704D4A0128DB09E96895E1FEEB1EED3099812AAFAB7943E32C33E82EBD5EDA1C6BC0978EF41651DC085FD2A3AF8DAD1E9F53CE782BD2D37EA84DF3894A811C2E61679D80DC3054E7C2AF38B18B9&retpath=aHR0cHM6Ly95YW5kZXguY29tL21hcHM%2C_1a9ede304289989c0bc915ff2687ce5b&t=2%252F1796052372%252Fe7cfede65542e3da2948aed8d218af8a&u=9850569956025045885&s=334de4479eb9d56c033a2dbce0faf79e"
+      "finalUrl": "https://yandex.com/showcaptcha?cc=1&form-fb-hint=2.25.32e2d4a298a8079557e5aee3aad982c436f6b7caf2427a7f9325db7fd69cb35e6ee083e7d42bed14b71381a4968c58e246a63a58328dc3bc15257f&mt=A4DE3C177C167D38D2B42ACB1320A7946C0FE79A30D3BE59DD95FDF5226AD74F0CAAB726CD93B0A9ACCA53E424289E7B74FA88A6EFD94FFE7CA1FF44E956D549F00B70BD82F0A360B021CBC7FDDD5CEE05A51268CFE34BC4476CA967F98131BF0B927E941D40EAAC6FEE83669155F9B4FC7E3341FB61243863DB3BF65A309366B3A46A0C12B09E58B28B9FD049840C9A9BF8416ED5DC1975&retpath=aHR0cHM6Ly95YW5kZXguY29tL21hcHM%2C_57c93c7f34a36c559e3aba34a0087926&t=2%252F1796656700%252F89da6c78238575ed7745260784915472&u=9891125733600984462&s=19ada172771b969dda9f6dddeaa28f26"
     },
     {
       "name": "Google Earth",
@@ -3961,7 +3964,7 @@
       "url": "http://www.bing.com/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://www.bing.com/?toHttps=1&redig=2F3ECD473B9642BB87D6D139B421E512"
+      "finalUrl": "https://www.bing.com/?toHttps=1&redig=3DD106A7CC664A7DB7DB0D937A12B788"
     },
     {
       "name": "DuckDuckGo",
@@ -3985,7 +3988,7 @@
       "url": "https://www.yandex.com/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://yandex.com/showcaptcha?cc=1&form-fb-hint=2.46.6b74e0bb6bbdd49d7f3b30e1e0ce0656c7590fa209fb3800832634a2b70049489d7d0c041dd9adde8a7bd0dac1a922337aba7b2db2cc789c0341c3&mt=B972D96A9E55034C1F4B86E9B514166F670BBE2296B7B8E3804EAB99B6D491B55D57D1C62A205F7A7CBC3B10150F4AA045991ABAA5FB5BAEDB0B77E89F46B50450887459C41695DC96E8E25C6FBF37EC27A4BC18328FD862D1B9F12F3F3CDB04EAE09C73DA51325113AA4062D1F7F1D9B596648AE43E9C331FCA7C4FB1E7257D4AD29D321BAEB6DB6AB934CAD5211D3F3BA9DAD0F63D0A39D774&retpath=aHR0cHM6Ly95YW5kZXguY29tLw%2C%2C_c66a7c3f4c0bd20daad0c0b7b821cc18&t=2%252F1796052374%252F30d405080867bd3c964e77eec9bf92b7&u=9850570122522137458&s=79e77e344b1a15eaa4a52d5873beea2f"
+      "finalUrl": "https://yandex.com/"
     },
     {
       "name": "Baidu",
@@ -4209,7 +4212,7 @@
       "url": "http://www.sciencedirect.com/",
       "status": "error",
       "reason": "HTTP 400",
-      "finalUrl": "https://www.sciencedirect.com/user/error/ATN-20?errorContext=hpx-3967ca79-2719-47ae-aa35-32bd6a1fe3bf"
+      "finalUrl": "https://www.sciencedirect.com/user/error/ATN-20?errorContext=hpx-d078b3a7-243a-42bb-8798-699902024458"
     },
     {
       "name": "Think Tank Search",
@@ -5081,7 +5084,7 @@
       "category": "Classifieds",
       "url": "http://www.totalcraigsearch.com/",
       "status": "dead",
-      "reason": "TLS: self-signed certificate"
+      "reason": "TLS: C0CC0BD0EB7B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
     },
     {
       "name": "Search Tempest",
@@ -5440,7 +5443,7 @@
       "url": "https://packetstorm.news/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://packetstorm.news/"
+      "finalUrl": "https://packetstorm.news/blocked.html"
     },
     {
       "name": "NVD - NIST",
@@ -5907,8 +5910,8 @@
       "name": "Verif!cation Quiz Bot",
       "category": "Training / Games",
       "url": "https://x.com/quiztime",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 403 (bot protection)",
       "finalUrl": "https://x.com/quiztime"
     },
     {
