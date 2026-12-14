@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "counts": {
-    "error": 24,
-    "blocked": 147,
-    "ok": 564,
-    "dead": 5,
+    "error": 26,
+    "blocked": 143,
+    "ok": 568,
+    "dead": 3,
     "moved": 3,
     "tor": 5
   },
@@ -493,8 +493,8 @@
       "name": "crt.sh subdomains",
       "category": "Domain Name / Subdomains",
       "url": "https://crt.sh/?q=%25.{target}",
-      "status": "dead",
-      "reason": "HTTP 404",
+      "status": "error",
+      "reason": "HTTP 502",
       "finalUrl": "https://crt.sh/?q=%25.example.com"
     },
     {
@@ -645,8 +645,8 @@
       "name": "crt.sh - Certificate Search",
       "category": "Domain Name / Certificate Search",
       "url": "https://crt.sh/",
-      "status": "error",
-      "reason": "HTTP 502",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://crt.sh/"
     },
     {
@@ -916,9 +916,8 @@
       "name": "W3bin.com",
       "category": "Domain Name / Analytics",
       "url": "https://w3bin.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "https://w3bin.com/"
+      "status": "error",
+      "reason": "UND_ERR_SOCKET: other side closed"
     },
     {
       "name": "Sitedossier",
@@ -1540,7 +1539,7 @@
       "url": "https://www.yandex.com/images/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://www.yandex.com/showcaptcha?cc=1&form-fb-hint=2.4.2c8d1fdd39ac510b23c8003e940838f16e86176421bd91d6320c6b4857cb9ac3264fb3902fe084e94a809504526efd128a72b54291df042ea4f105&mt=754458B242335CE2F1E878AFC122CD628A951DDA8EA36D508402AEFA6C0F8F217A15BD494D2E5B7834323C150B659DF1032F4EE742E5104239678176CAC95B7EB6435366843DF5D2F17EF82D74634A111AB99C1B6AE3B8603BB6819B8BFA54F97377E01BE530619F023C60EAA7B621E9FC0013A812A033ED76FD1E60E44AAFA9194F644853C2FB304D8233D68A371540AD94E2C2A254CFF0&retpath=aHR0cHM6Ly93d3cueWFuZGV4LmNvbS9pbWFnZXM%2C_d020c215145a51a9782e285c5ccee76d&t=2%252F1796656676%252F586c8fc3e4fc56640a7dc2286553bc1f&u=9891124141046114901&s=a7e1e6ce6cb856d24ea8bbe26f63e585"
+      "finalUrl": "https://www.yandex.com/showcaptcha?cc=1&form-fb-hint=2.4.3d5015ca1e7c73ba67c1fdf4630c036aab594c9b12cb87be45262b5147a333fdfe80ad21dcc999638b9fabd80b4fe580420243990c691fe517ecb5&mt=F8956705B35ED5E0D89E071AD9959BC1E014702F8913E011FB17D6B75F41C6728B5B959EEF530B8F10377FD0B5372F3481C365537C126FEE96A78CF816E503184E3F8880D8F6962E1A2456EA3B4FB0D273799D5539CFDD36E7B0EDF5449F4E02663B0AB6CE2650D7486849532AF73F275A7CABB61DE9B9CBD4831D4E29EADF7B0F38078610E88CD358138E1EF7CC5F9291892CC6A37C2A89&retpath=aHR0cHM6Ly93d3cueWFuZGV4LmNvbS9pbWFnZXM%2C_32b6e6432de24588f051f9d9db99cbed&t=2%252F1797281468%252F657755aacf51c637166d12b1449ad3f7&u=9933053206566935473&s=329360d42bbd1ccb7772a8a2eb0cd29b"
     },
     {
       "name": "Baidu Images",
@@ -1648,8 +1647,8 @@
       "name": "Picarta",
       "category": "Images / Videos / Docs / Images / Search",
       "url": "https://picarta.ai/",
-      "status": "blocked",
-      "reason": "HTTP 403 (bot protection)",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://picarta.ai/"
     },
     {
@@ -1862,9 +1861,9 @@
       "name": "Geo Search Tool",
       "category": "Images / Videos / Docs / Videos / Search",
       "url": "http://www.geosearchtool.com/",
-      "status": "blocked",
-      "reason": "HTTP 401",
-      "finalUrl": "http://ww547.geosearchtool.com/?tkn=19vnMT3S"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "http://www.geosearchtool.com/"
     },
     {
       "name": "Yahoo Video Search",
@@ -1974,8 +1973,8 @@
       "name": "Font Squirrel",
       "category": "Images / Videos / Docs / Fonts",
       "url": "https://www.fontsquirrel.com/matcherator",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 403 (bot protection)",
       "finalUrl": "https://www.fontsquirrel.com/matcherator"
     },
     {
@@ -2350,9 +2349,9 @@
       "name": "InfoSpace",
       "category": "People Search Engines / General People Search",
       "url": "http://infospace.com/",
-      "status": "blocked",
-      "reason": "HTTP 403 (bot protection)",
-      "finalUrl": "https://infospace.com/"
+      "status": "dead",
+      "reason": "HTTP 410",
+      "finalUrl": "http://infospace.com/"
     },
     {
       "name": "Webmii",
@@ -2550,9 +2549,9 @@
       "name": "Wamba.com",
       "category": "Dating",
       "url": "http://wamba.com/",
-      "status": "blocked",
-      "reason": "HTTP 403",
-      "finalUrl": "https://wamba.com/"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://wamba.com/en"
     },
     {
       "name": "AdultFriendFinder",
@@ -2704,7 +2703,7 @@
       "url": "http://freecarrierlookup.com/",
       "status": "blocked",
       "reason": "HTTP 403 (bot protection)",
-      "finalUrl": "http://freecarrierlookup.com/"
+      "finalUrl": "https://www.freecarrierlookup.com/"
     },
     {
       "name": "OpenCNAM",
@@ -2846,8 +2845,9 @@
       "name": "Mugshots.com",
       "category": "Public Records / Court / Criminal Records",
       "url": "http://mugshots.com/",
-      "status": "dead",
-      "reason": "DNS: domain does not resolve"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://mugshots.com/"
     },
     {
       "name": "judyrecords",
@@ -2885,8 +2885,8 @@
       "name": "Google Scholar Case Law",
       "category": "Public Records / Court / Criminal Records",
       "url": "https://scholar.google.com/",
-      "status": "blocked",
-      "reason": "HTTP 403",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://scholar.google.com/"
     },
     {
@@ -3181,7 +3181,7 @@
       "url": "https://www.google.com/finance",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://www.google.com/finance"
+      "finalUrl": "https://www.google.com/sgsync?url=https://www.google.com/finance&sig=1797281487_AeR99znI_feRzFYDuOAi5lGPAZ49PiIFyDpAJldFqtzkircvhw&sg_fe=finance&ei=z1Yga4TxGJTO_uMPsdHXyQY"
     },
     {
       "name": "OpenCorporates",
@@ -3331,8 +3331,8 @@
       "name": "Crunchbase",
       "category": "Business Records / Company Profiles",
       "url": "https://www.crunchbase.com/#/home/index",
-      "status": "blocked",
-      "reason": "HTTP 403 (bot protection)",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://www.crunchbase.com/"
     },
     {
@@ -3523,8 +3523,8 @@
       "name": "OpenSeaMap - The free nautical chart",
       "category": "Transportation / Marine Records",
       "url": "http://www.openseamap.org",
-      "status": "blocked",
-      "reason": "HTTP 403",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://openseamap.org/"
     },
     {
@@ -3587,9 +3587,8 @@
       "name": "Astrometry",
       "category": "Geolocation Tools / Maps / Geolocation Tools",
       "url": "https://nova.astrometry.net/",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "https://nova.astrometry.net/"
+      "status": "error",
+      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: nova.astrometry.net:443, timeout: 10000ms)"
     },
     {
       "name": "SunCalc",
@@ -3781,7 +3780,7 @@
       "url": "https://yandex.com/maps/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://yandex.com/showcaptcha?cc=1&form-fb-hint=2.25.32e2d4a298a8079557e5aee3aad982c436f6b7caf2427a7f9325db7fd69cb35e6ee083e7d42bed14b71381a4968c58e246a63a58328dc3bc15257f&mt=A4DE3C177C167D38D2B42ACB1320A7946C0FE79A30D3BE59DD95FDF5226AD74F0CAAB726CD93B0A9ACCA53E424289E7B74FA88A6EFD94FFE7CA1FF44E956D549F00B70BD82F0A360B021CBC7FDDD5CEE05A51268CFE34BC4476CA967F98131BF0B927E941D40EAAC6FEE83669155F9B4FC7E3341FB61243863DB3BF65A309366B3A46A0C12B09E58B28B9FD049840C9A9BF8416ED5DC1975&retpath=aHR0cHM6Ly95YW5kZXguY29tL21hcHM%2C_57c93c7f34a36c559e3aba34a0087926&t=2%252F1796656700%252F89da6c78238575ed7745260784915472&u=9891125733600984462&s=19ada172771b969dda9f6dddeaa28f26"
+      "finalUrl": "https://yandex.com/showcaptcha?cc=1&form-fb-hint=2.25.517c21450f0c97a39d9cfd3806164d36522c583cb8a322c905f36689f58c5adb6b70621be2fbd72abb30e9ec37cc2ba1adaebc7e10427cde396ef0&mt=0D2ED0D9BC48EF80BED5A8C7FEE7C651221203A22AD5B04EAD087E780D6DD37F8F1CEDC6FC23EF6275636E3F30A33F8CFA1BEEDBA29C660CA3EB268B3D6BB04A63C0CC9B17E0918F3296DF11D1769DDD9F5790AEB0CB0C9891A5D5C978AC91DD16044A7EE7AAE5B8DDBDE1A02EF95A4A299F49F292F4AD01D0D342429CCBD919EE0CE667827B6AA017498BB672E0AE576D10E844B9AA306E&retpath=aHR0cHM6Ly95YW5kZXguY29tL21hcHM%2C_895ce45727fa9da9007dcd49cbb3a67c&t=2%252F1797281493%252F1a3348fb314c6b0be13c4f05dc35bfad&u=9933054874421311885&s=52420986a3fb7aaf467577b847a2804a"
     },
     {
       "name": "Google Earth",
@@ -3803,9 +3802,8 @@
       "name": "Corona",
       "category": "Geolocation Tools / Maps",
       "url": "http://corona.cast.uark.edu/",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "https://corona.cast.uark.edu/"
+      "status": "error",
+      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: corona.cast.uark.edu:80, timeout: 10000ms)"
     },
     {
       "name": "Daum (Korean)",
@@ -3964,7 +3962,7 @@
       "url": "http://www.bing.com/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://www.bing.com/?toHttps=1&redig=3DD106A7CC664A7DB7DB0D937A12B788"
+      "finalUrl": "https://www.bing.com/?toHttps=1&redig=AF822EFF056A4824AD553A1044E70BF7"
     },
     {
       "name": "DuckDuckGo",
@@ -4130,17 +4128,16 @@
       "name": "PubPeer",
       "category": "Search Engines / Academic / Publication Search",
       "url": "https://pubpeer.com/",
-      "status": "ok",
-      "reason": "HTTP 200",
+      "status": "blocked",
+      "reason": "HTTP 403 (bot protection)",
       "finalUrl": "https://pubpeer.com/"
     },
     {
       "name": "Bielefeld Academic Search Engine",
       "category": "Search Engines / Academic / Publication Search",
       "url": "https://www.base-search.net/Search/Advanced",
-      "status": "ok",
-      "reason": "HTTP 200",
-      "finalUrl": "https://www.base-search.net/Search/Advanced"
+      "status": "error",
+      "reason": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.base-search.net:443, timeout: 10000ms)"
     },
     {
       "name": "PubMed - National Center for Biotechnology Information",
@@ -4210,9 +4207,9 @@
       "name": "Science Direct",
       "category": "Search Engines / Academic / Publication Search",
       "url": "http://www.sciencedirect.com/",
-      "status": "error",
-      "reason": "HTTP 400",
-      "finalUrl": "https://www.sciencedirect.com/user/error/ATN-20?errorContext=hpx-d078b3a7-243a-42bb-8798-699902024458"
+      "status": "blocked",
+      "reason": "HTTP 403 (bot protection)",
+      "finalUrl": "https://www.sciencedirect.com/"
     },
     {
       "name": "Think Tank Search",
@@ -4753,8 +4750,8 @@
       "name": "Word Reference",
       "category": "Language Translation / Text",
       "url": "https://www.wordreference.com/",
-      "status": "error",
-      "reason": "HTTP 418",
+      "status": "ok",
+      "reason": "HTTP 200",
       "finalUrl": "https://www.wordreference.com/"
     },
     {
@@ -5029,7 +5026,7 @@
       "url": "http://craigslist.org/",
       "status": "ok",
       "reason": "HTTP 200",
-      "finalUrl": "https://www.craigslist.org/area/raleigh"
+      "finalUrl": "https://www.craigslist.org/area/desmoines"
     },
     {
       "name": "Kijiji - Canada Classifieds",
@@ -5083,8 +5080,9 @@
       "name": "TotalCraigSearch",
       "category": "Classifieds",
       "url": "http://www.totalcraigsearch.com/",
-      "status": "dead",
-      "reason": "TLS: C0CC0BD0EB7B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 80\n"
+      "status": "ok",
+      "reason": "HTTP 200",
+      "finalUrl": "https://ww17.totalcraigsearch.com/"
     },
     {
       "name": "Search Tempest",
